@@ -5,12 +5,21 @@
     <link>https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/</link>
     <description>Private snow forecast briefings for the Pacific Northwest and northern Rockies, plus a weekly NWAC avalanche briefing.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 24 Nov 2026 09:54:26 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 21:09:31 -0800</lastBuildDate>
     <itunes:author>Daily Snow Briefing</itunes:author>
     <itunes:image href="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/cover.jpg"/>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Sat Nov 28: Indy: White Pass, Mt. Hood Meadows 14&quot;. Boyne: Alpental 16&quot;. WA: More snow on the way this weekend</title>
+      <description>Indy: White Pass, Mt. Hood Meadows 14&quot;. Boyne: Alpental 16&quot;. WA: More snow on the way this weekend</description>
+      <guid isPermaLink="false">daily-snow-video-2026-11-28</guid>
+      <pubDate>Sat, 28 Nov 2026 09:30:00 -0800</pubDate>
+      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-11-28.mp4" length="6204763" type="video/mp4"/>
+      <itunes:duration>3:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tue Nov 24: Indy: Mt. Cain 20&quot;, Mt. Washington 19&quot;. Boyne: Big Sky 7&quot;. WA: Double atmospheric rivers inbound</title>
       <description>Indy: Mt. Cain 20&quot;, Mt. Washington 19&quot;. Boyne: Big Sky 7&quot;. WA: Double atmospheric rivers inbound</description>
