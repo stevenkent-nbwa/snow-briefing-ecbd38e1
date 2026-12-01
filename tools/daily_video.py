@@ -28,9 +28,10 @@ REG = {"WA": ("Washington", (-124.9, -116.6, 45.5, 49.15), [["indy"], ["boyne"],
 L, R_, UP, DN = (-1, 0, "right"), (1, 0, "left"), (0, 1.25, "center"), (0, -1.2, "center")
 # name: (lat, lon, pass, label side). Positions are nudged apart for legibility. lat None = listed in a corner note.
 RES = {"WA": {"Hurricane Ridge": (47.97, -123.5, "indy", UP), "White Pass": (46.64, -121.39, "indy", L), "Bluewood": (46.08, -117.85, "indy", L),
-              "49 North": (48.3, -117.56, "indy", L), "Loup Loup": (48.39, -119.9, "indy", UP), "Snoqualmie": (47.27, -121.41, "boyne", R_),
+              "49 North": (48.3, -117.56, "indy", L), "Loup Loup": (48.39, -119.9, "indy", UP), "Snoqualmie": (47.27, -121.41, "boyne", L),
               "Alpental": (47.6, -121.43, "boyne", R_), "Crystal": (46.94, -121.48, "other", L), "Mt. Baker": (48.86, -121.67, "other", R_),
-              "Stevens Pass": (47.93, -120.95, "other", R_)},
+              "Stevens Pass": (47.93, -120.95, "other", R_),
+              "Mission Ridge": (47.29, -120.3, "other", R_)},
        "OR": {"Mt. Hood Meadows": (45.3, -121.5, "indy", R_), "Cooper Spur": (45.72, -121.5, "indy", R_), "Hoodoo": (44.41, -121.87, "indy", R_),
               "Timberline": (45.3, -122.12, "other", L), "Mt. Bachelor": (43.98, -121.69, "other", R_), "Willamette Pass": (43.6, -122.03, "other", L),
               "Mt. Ashland": (42.08, -122.72, "other", R_), "Anthony Lakes": (44.96, -118.23, "other", L)},
