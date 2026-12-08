@@ -5,37 +5,19 @@
     <link>https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/</link>
     <description>Private snow forecast briefings for the Pacific Northwest and northern Rockies, plus a weekly NWAC avalanche briefing.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:52:02 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 10:33:43 -0800</lastBuildDate>
     <itunes:author>Daily Snow Briefing</itunes:author>
     <itunes:image href="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/cover.jpg"/>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Sun Dec 6: Indy: Shames 42in, White Pass 20in; Boyne: Alpental 12in. WA: light now, big storm cycle late week</title>
-      <description>Indy: Shames 42in, White Pass 20in; Boyne: Alpental 12in. WA: light now, big storm cycle late week</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-06</guid>
-      <pubDate>Sun, 06 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-06.mp4" length="6143396" type="video/mp4"/>
-      <itunes:duration>3:03</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Thu Dec 3: Indy: Pomerelle 24in, Magic 23in; Boyne: Alpental 6in. WA: Quick hit today, monster storm next week</title>
-      <description>Indy: Pomerelle 24in, Magic 23in; Boyne: Alpental 6in. WA: Quick hit today, monster storm next week</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-03.mp4" length="6255858" type="video/mp4"/>
-      <itunes:duration>3:12</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tue Dec 1: Indy: Shames 17in, Magic/Pomerelle 14in. Boyne: Alpental 7in. WA: More snow today, big pattern change possible</title>
-      <description>Indy: Shames 17in, Magic/Pomerelle 14in. Boyne: Alpental 7in. WA: More snow today, big pattern change possible</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-01.mp4" length="6664094" type="video/mp4"/>
-      <itunes:duration>3:24</itunes:duration>
+      <title>Tue Dec 8: Indy: Mt. Hood Meadows 31in, White Pass 30in; Boyne: Alpental 29in. WA: colder storm late week</title>
+      <description>Indy: Mt. Hood Meadows 31in, White Pass 30in; Boyne: Alpental 29in. WA: colder storm late week</description>
+      <guid isPermaLink="false">daily-snow-video-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 09:30:00 -0800</pubDate>
+      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-08.mp4" length="6268956" type="video/mp4"/>
+      <itunes:duration>3:22</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
