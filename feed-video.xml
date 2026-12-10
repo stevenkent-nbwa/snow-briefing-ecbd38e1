@@ -5,12 +5,21 @@
     <link>https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/</link>
     <description>Private snow forecast briefings for the Pacific Northwest and northern Rockies, plus a weekly NWAC avalanche briefing.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:25:31 -0800</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:33:24 -0800</lastBuildDate>
     <itunes:author>Daily Snow Briefing</itunes:author>
     <itunes:image href="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/cover.jpg"/>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Thu Dec 10: Indy: Mt. Hood Meadows 34in, White Pass 32in; Boyne: Alpental 34in. WA: Here we go! Heavy Cascade snow</title>
+      <description>Indy: Mt. Hood Meadows 34in, White Pass 32in; Boyne: Alpental 34in. WA: Here we go! Heavy Cascade snow</description>
+      <guid isPermaLink="false">daily-snow-video-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 09:30:00 -0800</pubDate>
+      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-10.mp4" length="6304627" type="video/mp4"/>
+      <itunes:duration>3:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Wed Dec 9: Indy: Mt. Hood Meadows 41in; Boyne: Alpental 37in. WA: rain today, then snow Thursday-Friday</title>
       <description>Indy: Mt. Hood Meadows 41in; Boyne: Alpental 37in. WA: rain today, then snow Thursday-Friday</description>
