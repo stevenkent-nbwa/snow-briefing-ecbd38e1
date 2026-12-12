@@ -5,7 +5,7 @@
     <link>https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/</link>
     <description>Private snow forecast briefings for the Pacific Northwest and northern Rockies, plus a weekly NWAC avalanche briefing.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 12 Dec 2026 14:02:06 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 14:02:22 -0800</lastBuildDate>
     <itunes:author>Daily Snow Briefing</itunes:author>
     <itunes:image href="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/cover.jpg"/>
     <itunes:category text="Sports"/>
@@ -18,6 +18,15 @@
       <pubDate>Sat, 12 Dec 2026 09:30:00 -0800</pubDate>
       <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-12.mp4" length="6075957" type="video/mp4"/>
       <itunes:duration>3:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Avalanche · Sat Dec 12: Snoqualmie: Considerable/Moderate/Low (above/near/below treeline); storm slab over the 12/10 crust</title>
+      <description>Snoqualmie: Considerable/Moderate/Low (above/near/below treeline); storm slab over the 12/10 crust</description>
+      <guid isPermaLink="false">daily-snow-video-2026-12-12-avalanche</guid>
+      <pubDate>Sat, 12 Dec 2026 10:30:00 -0800</pubDate>
+      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-12-avalanche.mp4" length="6474302" type="video/mp4"/>
+      <itunes:duration>3:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
