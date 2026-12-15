@@ -5,82 +5,19 @@
     <link>https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/</link>
     <description>Private snow forecast briefings for the Pacific Northwest and northern Rockies, plus a weekly NWAC avalanche briefing.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:59:57 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:04:01 -0800</lastBuildDate>
     <itunes:author>Daily Snow Briefing</itunes:author>
     <itunes:image href="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/cover.jpg"/>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Mon Dec 14: Indy: Shames 39&quot;, Mt. Cain 26&quot;. Boyne: Alpental 34&quot;. WA: sneaky pow day Tuesday, deep weekend</title>
-      <description>Indy: Shames 39&quot;, Mt. Cain 26&quot;. Boyne: Alpental 34&quot;. WA: sneaky pow day Tuesday, deep weekend</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-14</guid>
-      <pubDate>Mon, 14 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-14.mp4" length="6440147" type="video/mp4"/>
-      <itunes:duration>3:21</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Sat Dec 12: Indy: Shames 37&quot;, White Pass 23&quot; | Boyne: Alpental 27&quot; | WA: Cold powder, more snow, rain Sunday</title>
-      <description>Indy: Shames 37&quot;, White Pass 23&quot; | Boyne: Alpental 27&quot; | WA: Cold powder, more snow, rain Sunday</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-12.mp4" length="6075957" type="video/mp4"/>
-      <itunes:duration>3:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Avalanche · Sat Dec 12: Snoqualmie: Considerable/Moderate/Low (above/near/below treeline); storm slab over the 12/10 crust</title>
-      <description>Snoqualmie: Considerable/Moderate/Low (above/near/below treeline); storm slab over the 12/10 crust</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-12-avalanche</guid>
-      <pubDate>Sat, 12 Dec 2026 10:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-12-avalanche.mp4" length="6474302" type="video/mp4"/>
-      <itunes:duration>3:13</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Thu Dec 10: Indy: Mt. Hood Meadows 34in, White Pass 32in; Boyne: Alpental 34in. WA: Here we go! Heavy Cascade snow</title>
-      <description>Indy: Mt. Hood Meadows 34in, White Pass 32in; Boyne: Alpental 34in. WA: Here we go! Heavy Cascade snow</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-10</guid>
-      <pubDate>Thu, 10 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-10.mp4" length="6304627" type="video/mp4"/>
-      <itunes:duration>3:05</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Avalanche · Thu Dec 10: Snoqualmie today: Moderate above/near treeline, no rating below; wind slab and wet loose</title>
-      <description>Snoqualmie today: Moderate above/near treeline, no rating below; wind slab and wet loose</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-10-avalanche</guid>
-      <pubDate>Thu, 10 Dec 2026 10:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-10-avalanche.mp4" length="6279405" type="video/mp4"/>
-      <itunes:duration>3:11</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Wed Dec 9: Indy: Mt. Hood Meadows 41in; Boyne: Alpental 37in. WA: rain today, then snow Thursday-Friday</title>
-      <description>Indy: Mt. Hood Meadows 41in; Boyne: Alpental 37in. WA: rain today, then snow Thursday-Friday</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-09</guid>
-      <pubDate>Wed, 09 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-09.mp4" length="6864089" type="video/mp4"/>
-      <itunes:duration>3:28</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tue Dec 8: Indy: Mt. Hood Meadows 31in, White Pass 30in; Boyne: Alpental 29in. WA: colder storm late week</title>
-      <description>Indy: Mt. Hood Meadows 31in, White Pass 30in; Boyne: Alpental 29in. WA: colder storm late week</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-08</guid>
-      <pubDate>Tue, 08 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-08.mp4" length="6268956" type="video/mp4"/>
-      <itunes:duration>3:22</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Avalanche · Tue Dec 8: Snoqualmie: Considerable above, Moderate near, no rating below treeline; storm slab and wet loose</title>
-      <description>Snoqualmie: Considerable above, Moderate near, no rating below treeline; storm slab and wet loose</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-08-avalanche</guid>
-      <pubDate>Tue, 08 Dec 2026 10:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-08-avalanche.mp4" length="6634071" type="video/mp4"/>
-      <itunes:duration>3:19</itunes:duration>
+      <title>Tue Dec 15: Indy: Hood Meadows 42in, White Pass 41in. Boyne: Alpental 51in. WA: refresh Wednesday, then a weekend megastorm</title>
+      <description>Indy: Hood Meadows 42in, White Pass 41in. Boyne: Alpental 51in. WA: refresh Wednesday, then a weekend megastorm</description>
+      <guid isPermaLink="false">daily-snow-video-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 09:30:00 -0800</pubDate>
+      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-15.mp4" length="6432576" type="video/mp4"/>
+      <itunes:duration>3:15</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
