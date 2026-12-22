@@ -5,46 +5,19 @@
     <link>https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/</link>
     <description>Private snow forecast briefings for the Pacific Northwest and northern Rockies, plus a weekly NWAC avalanche briefing.</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:57:05 -0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:50:03 -0800</lastBuildDate>
     <itunes:author>Daily Snow Briefing</itunes:author>
     <itunes:image href="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/cover.jpg"/>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
     <item>
-      <title>Fri Dec 18: Indy: Meadows 80in, White Pass 51in. Boyne: Alpental 50in. WA: several more feet through Monday.</title>
-      <description>Indy: Meadows 80in, White Pass 51in. Boyne: Alpental 50in. WA: several more feet through Monday.</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-18.mp4" length="6047163" type="video/mp4"/>
-      <itunes:duration>3:03</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Thu Dec 17: Indy: Mt. Hood Meadows 65&quot;, White Pass 55&quot;; Boyne: Alpental 40&quot;. WA: feet of snow for the Cascades</title>
-      <description>Indy: Mt. Hood Meadows 65&quot;, White Pass 55&quot;; Boyne: Alpental 40&quot;. WA: feet of snow for the Cascades</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-17</guid>
-      <pubDate>Thu, 17 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-17.mp4" length="6938698" type="video/mp4"/>
-      <itunes:duration>3:35</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Avalanche · Thu Dec 17: Snoqualmie Moderate/Moderate/Low today, Considerable up high Friday; fresh wind slabs near and above treeline</title>
-      <description>Snoqualmie Moderate/Moderate/Low today, Considerable up high Friday; fresh wind slabs near and above treeline</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-17-avalanche</guid>
-      <pubDate>Thu, 17 Dec 2026 10:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-17-avalanche.mp4" length="6710965" type="video/mp4"/>
-      <itunes:duration>3:20</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Tue Dec 15: Indy: Hood Meadows 42in, White Pass 41in. Boyne: Alpental 51in. WA: refresh Wednesday, then a weekend megastorm</title>
-      <description>Indy: Hood Meadows 42in, White Pass 41in. Boyne: Alpental 51in. WA: refresh Wednesday, then a weekend megastorm</description>
-      <guid isPermaLink="false">daily-snow-video-2026-12-15</guid>
-      <pubDate>Tue, 15 Dec 2026 09:30:00 -0800</pubDate>
-      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-15.mp4" length="6432576" type="video/mp4"/>
-      <itunes:duration>3:15</itunes:duration>
+      <title>Tue Dec 22: Indy: Shames 33&quot;, Mt. Cain 29&quot;; Boyne: Cypress 35&quot;, Alpental 28&quot;; WA: Lots of snow, but power outages abound</title>
+      <description>Indy: Shames 33&quot;, Mt. Cain 29&quot;; Boyne: Cypress 35&quot;, Alpental 28&quot;; WA: Lots of snow, but power outages abound</description>
+      <guid isPermaLink="false">daily-snow-video-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 09:30:00 -0800</pubDate>
+      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-22.mp4" length="6340431" type="video/mp4"/>
+      <itunes:duration>3:12</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
