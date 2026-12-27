@@ -5,12 +5,21 @@
     <link>https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/</link>
     <description>Private snow forecast briefings for the Pacific Northwest and northern Rockies, plus a weekly NWAC avalanche briefing.</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:50:03 -0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 17:25:39 -0800</lastBuildDate>
     <itunes:author>Daily Snow Briefing</itunes:author>
     <itunes:image href="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/cover.jpg"/>
     <itunes:category text="Sports"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
+    <item>
+      <title>Sat Dec 26: Indy: Mt. Cain 42&quot;, Shames 39&quot;; Boyne: Cypress 25&quot;, Alpental 18&quot;. WA: wind today, fresh snow, calmer Sunday.</title>
+      <description>Indy: Mt. Cain 42&quot;, Shames 39&quot;; Boyne: Cypress 25&quot;, Alpental 18&quot;. WA: wind today, fresh snow, calmer Sunday.</description>
+      <guid isPermaLink="false">daily-snow-video-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 09:30:00 -0800</pubDate>
+      <enclosure url="https://stevenkent-nbwa.github.io/snow-briefing-ecbd38e1/episodes/2026-12-26.mp4" length="6664501" type="video/mp4"/>
+      <itunes:duration>3:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Tue Dec 22: Indy: Shames 33&quot;, Mt. Cain 29&quot;; Boyne: Cypress 35&quot;, Alpental 28&quot;; WA: Lots of snow, but power outages abound</title>
       <description>Indy: Shames 33&quot;, Mt. Cain 29&quot;; Boyne: Cypress 35&quot;, Alpental 28&quot;; WA: Lots of snow, but power outages abound</description>
